@@ -72,7 +72,6 @@ a { color: inherit; }
   transition: transform .2s var(--ease-open); }
 .pill:hover { transform: translateY(-1px) scale(1.01); }
 .pill:active { transform: scale(0.96); }
-.pill.soon { cursor: default; }
 .pill svg { width: 20px; height: 20px; }
 .chip { display: inline-flex; align-items: center; gap: 6px; padding: 7px 13px; border-radius: 999px; font-size: 13px; font-weight: 600;
   background: rgba(255, 255, 255, 0.85); color: var(--ink); }
